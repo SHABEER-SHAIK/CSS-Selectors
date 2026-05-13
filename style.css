@@ -1,0 +1,41 @@
+body{
+    background-color:#ffa16f ;
+
+}
+.head{
+    #bglime{
+        background-color: rgb(58, 247, 58);
+    }
+    color: darkblue;
+}
+p{
+    color: white;
+}
+#para{
+    color: #33b433;
+}
+.paragraph{
+    color: black;
+    font-size: 2rem;
+}
+ol li:nth-child(2){
+    color:blue;
+   
+}
+ol li:nth-child(3){
+        color: red;
+}
+ul li{
+    color: white;
+   
+}
+ul li:nth-child(1){
+        a{
+            background-color: yellow;
+        }
+}
+ul li:nth-child(2){
+        a{
+            background-color: rgb(154, 121, 246);
+        }
+}
